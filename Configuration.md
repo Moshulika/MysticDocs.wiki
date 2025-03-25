@@ -1,5 +1,7 @@
 # Configuring MysticTreasures
 
+Updating from versions lower than 2.0 requires you to delete your MysticTreasures folder in order for the plugin to generate the new files correctly! If you don't do that, the plugin won't start correctly.
+
 ## Config
 
 ```yaml
