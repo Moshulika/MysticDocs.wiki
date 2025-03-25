@@ -1,6 +1,5 @@
-# Mystic Treasures
+# Common questions
 
-Common questions
 1. How to add MythicMobs treasure keeper?
 Just add it the the `'mobs'` section, as you would add another normal mob, keeping the format `"mob:number"`
 
